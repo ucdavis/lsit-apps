@@ -1,7 +1,7 @@
 {
   "version": "36.0.0",
   "files": {
-    "24368e6f982298d551d888686463a8fdc0eebe6f54f16f92e713c8a4d301c58f": {
+    "3c75c9b74ce085615da40a2c74405854dc1663b564adf54f3f6432ca5162c696": {
       "source": {
         "path": "LSITComp2AppProdStack.template.json",
         "packaging": "file"
@@ -9,7 +9,7 @@
       "destinations": {
         "042277129213-us-west-2": {
           "bucketName": "cdk-hnb659fds-assets-042277129213-us-west-2",
-          "objectKey": "24368e6f982298d551d888686463a8fdc0eebe6f54f16f92e713c8a4d301c58f.json",
+          "objectKey": "3c75c9b74ce085615da40a2c74405854dc1663b564adf54f3f6432ca5162c696.json",
           "region": "us-west-2",
           "assumeRoleArn": "arn:${AWS::Partition}:iam::042277129213:role/cdk-hnb659fds-file-publishing-role-042277129213-us-west-2"
         }

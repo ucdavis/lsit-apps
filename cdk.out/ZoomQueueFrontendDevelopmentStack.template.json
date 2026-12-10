@@ -280,6 +280,7 @@
     },
     "DesiredCount": 1,
     "EnableECSManagedTags": false,
+    "EnableExecuteCommand": false,
     "HealthCheckGracePeriodSeconds": 60,
     "LaunchType": "FARGATE",
     "LoadBalancers": [

@@ -2494,6 +2494,7 @@
                     },
                     "desiredCount": 1,
                     "enableEcsManagedTags": false,
+                    "enableExecuteCommand": false,
                     "healthCheckGracePeriodSeconds": 60,
                     "launchType": "FARGATE",
                     "loadBalancers": [
@@ -3372,6 +3373,7 @@
                     },
                     "desiredCount": 1,
                     "enableEcsManagedTags": false,
+                    "enableExecuteCommand": false,
                     "healthCheckGracePeriodSeconds": 60,
                     "launchType": "FARGATE",
                     "loadBalancers": [
@@ -4083,6 +4085,7 @@
                     },
                     "desiredCount": 1,
                     "enableEcsManagedTags": false,
+                    "enableExecuteCommand": false,
                     "healthCheckGracePeriodSeconds": 60,
                     "launchType": "FARGATE",
                     "loadBalancers": [
@@ -5988,6 +5991,7 @@
                     },
                     "desiredCount": 1,
                     "enableEcsManagedTags": false,
+                    "enableExecuteCommand": false,
                     "healthCheckGracePeriodSeconds": 60,
                     "launchType": "FARGATE",
                     "loadBalancers": [
@@ -6020,6 +6024,7 @@
                         ]
                       }
                     },
+                    "platformVersion": "LATEST",
                     "serviceName": "frontdesk-app-client-production",
                     "taskDefinition": {
                       "Ref": "FrontdeskappclientProductionTask3EBC3836"
@@ -7949,6 +7954,7 @@
                     },
                     "desiredCount": 1,
                     "enableEcsManagedTags": false,
+                    "enableExecuteCommand": false,
                     "healthCheckGracePeriodSeconds": 60,
                     "launchType": "FARGATE",
                     "loadBalancers": [
@@ -7981,6 +7987,7 @@
                         ]
                       }
                     },
+                    "platformVersion": "LATEST",
                     "serviceName": "frontdesk-app-server-production",
                     "taskDefinition": {
                       "Ref": "FrontdeskappserverProductionTask1E90E5EC"
@@ -8629,6 +8636,7 @@
                     },
                     "desiredCount": 1,
                     "enableEcsManagedTags": false,
+                    "enableExecuteCommand": false,
                     "healthCheckGracePeriodSeconds": 60,
                     "launchType": "FARGATE",
                     "loadBalancers": [
@@ -8661,6 +8669,7 @@
                         ]
                       }
                     },
+                    "platformVersion": "LATEST",
                     "serviceName": "frontdesk-app-websocket-production",
                     "taskDefinition": {
                       "Ref": "FrontdeskappwebsocketProductionTask429D12E0"
@@ -11671,6 +11680,7 @@
                     },
                     "desiredCount": 1,
                     "enableEcsManagedTags": false,
+                    "enableExecuteCommand": false,
                     "launchType": "FARGATE",
                     "networkConfiguration": {
                       "awsvpcConfiguration": {
@@ -11693,6 +11703,7 @@
                         ]
                       }
                     },
+                    "platformVersion": "LATEST",
                     "serviceName": "frontdesk-app-session-worker-production",
                     "taskDefinition": {
                       "Ref": "FrontdeskappsessionworkerProductionTask9C456D3B"
@@ -12876,6 +12887,30 @@
                                   "Arn"
                                 ]
                               }
+                            },
+                            {
+                              "Action": [
+                                "ssmmessages:CreateControlChannel",
+                                "ssmmessages:CreateDataChannel",
+                                "ssmmessages:OpenControlChannel",
+                                "ssmmessages:OpenDataChannel"
+                              ],
+                              "Effect": "Allow",
+                              "Resource": "*"
+                            },
+                            {
+                              "Action": "logs:DescribeLogGroups",
+                              "Effect": "Allow",
+                              "Resource": "*"
+                            },
+                            {
+                              "Action": [
+                                "logs:CreateLogStream",
+                                "logs:DescribeLogStreams",
+                                "logs:PutLogEvents"
+                              ],
+                              "Effect": "Allow",
+                              "Resource": "*"
                             }
                           ],
                           "Version": "2012-10-17"
@@ -12938,6 +12973,16 @@
                               ]
                             ]
                           }
+                        },
+                        {
+                          "Action": [
+                            "ssmmessages:CreateControlChannel",
+                            "ssmmessages:CreateDataChannel",
+                            "ssmmessages:OpenControlChannel",
+                            "ssmmessages:OpenDataChannel"
+                          ],
+                          "Effect": "Allow",
+                          "Resource": "*"
                         }
                       ],
                       "Version": "2012-10-17"
@@ -13203,6 +13248,7 @@
                     },
                     "desiredCount": 1,
                     "enableEcsManagedTags": false,
+                    "enableExecuteCommand": true,
                     "healthCheckGracePeriodSeconds": 60,
                     "launchType": "FARGATE",
                     "loadBalancers": [
@@ -13235,6 +13281,7 @@
                         ]
                       }
                     },
+                    "platformVersion": "LATEST",
                     "serviceName": "frontdesk-app-client-staging",
                     "taskDefinition": {
                       "Ref": "FrontdeskappclientStagingTask66E32AE1"
@@ -13984,6 +14031,7 @@
                     },
                     "desiredCount": 1,
                     "enableEcsManagedTags": false,
+                    "enableExecuteCommand": false,
                     "healthCheckGracePeriodSeconds": 60,
                     "launchType": "FARGATE",
                     "loadBalancers": [
@@ -14016,6 +14064,7 @@
                         ]
                       }
                     },
+                    "platformVersion": "LATEST",
                     "serviceName": "frontdesk-app-server-staging",
                     "taskDefinition": {
                       "Ref": "FrontdeskappserverStagingTask7558327F"
@@ -14815,6 +14864,7 @@
                     },
                     "desiredCount": 1,
                     "enableEcsManagedTags": false,
+                    "enableExecuteCommand": false,
                     "healthCheckGracePeriodSeconds": 60,
                     "launchType": "FARGATE",
                     "loadBalancers": [
@@ -14847,6 +14897,7 @@
                         ]
                       }
                     },
+                    "platformVersion": "LATEST",
                     "serviceName": "frontdesk-app-websocket-staging",
                     "taskDefinition": {
                       "Ref": "FrontdeskappwebsocketStagingTask00F3E563"
@@ -17857,6 +17908,7 @@
                     },
                     "desiredCount": 1,
                     "enableEcsManagedTags": false,
+                    "enableExecuteCommand": false,
                     "launchType": "FARGATE",
                     "networkConfiguration": {
                       "awsvpcConfiguration": {
@@ -17879,6 +17931,7 @@
                         ]
                       }
                     },
+                    "platformVersion": "LATEST",
                     "serviceName": "frontdesk-app-session-worker-staging",
                     "taskDefinition": {
                       "Ref": "FrontdeskappsessionworkerStagingTaskE73F18D0"
@@ -19734,6 +19787,7 @@
                     },
                     "desiredCount": 1,
                     "enableEcsManagedTags": false,
+                    "enableExecuteCommand": false,
                     "healthCheckGracePeriodSeconds": 60,
                     "launchType": "FARGATE",
                     "loadBalancers": [
@@ -19766,6 +19820,7 @@
                         ]
                       }
                     },
+                    "platformVersion": "LATEST",
                     "serviceName": "qualtrics-tools-production",
                     "taskDefinition": {
                       "Ref": "QualtricstoolsProductionTask032405F3"
@@ -21281,6 +21336,30 @@
                                   "Arn"
                                 ]
                               }
+                            },
+                            {
+                              "Action": [
+                                "ssmmessages:CreateControlChannel",
+                                "ssmmessages:CreateDataChannel",
+                                "ssmmessages:OpenControlChannel",
+                                "ssmmessages:OpenDataChannel"
+                              ],
+                              "Effect": "Allow",
+                              "Resource": "*"
+                            },
+                            {
+                              "Action": "logs:DescribeLogGroups",
+                              "Effect": "Allow",
+                              "Resource": "*"
+                            },
+                            {
+                              "Action": [
+                                "logs:CreateLogStream",
+                                "logs:DescribeLogStreams",
+                                "logs:PutLogEvents"
+                              ],
+                              "Effect": "Allow",
+                              "Resource": "*"
                             }
                           ],
                           "Version": "2012-10-17"
@@ -21343,6 +21422,16 @@
                               ]
                             ]
                           }
+                        },
+                        {
+                          "Action": [
+                            "ssmmessages:CreateControlChannel",
+                            "ssmmessages:CreateDataChannel",
+                            "ssmmessages:OpenControlChannel",
+                            "ssmmessages:OpenDataChannel"
+                          ],
+                          "Effect": "Allow",
+                          "Resource": "*"
                         }
                       ],
                       "Version": "2012-10-17"
@@ -21608,6 +21697,7 @@
                     },
                     "desiredCount": 1,
                     "enableEcsManagedTags": false,
+                    "enableExecuteCommand": true,
                     "healthCheckGracePeriodSeconds": 60,
                     "launchType": "FARGATE",
                     "loadBalancers": [
@@ -21640,6 +21730,7 @@
                         ]
                       }
                     },
+                    "platformVersion": "LATEST",
                     "serviceName": "qualtrics-tools-staging",
                     "taskDefinition": {
                       "Ref": "QualtricstoolsStagingTask70B5900B"
@@ -23477,6 +23568,7 @@
                     },
                     "desiredCount": 1,
                     "enableEcsManagedTags": false,
+                    "enableExecuteCommand": false,
                     "healthCheckGracePeriodSeconds": 60,
                     "launchType": "FARGATE",
                     "loadBalancers": [
@@ -23509,6 +23601,7 @@
                         ]
                       }
                     },
+                    "platformVersion": "LATEST",
                     "serviceName": "lsit-coal-production",
                     "taskDefinition": {
                       "Ref": "LsitcoalProductionTask43EF3285"
@@ -26632,6 +26725,7 @@
                     },
                     "desiredCount": 1,
                     "enableEcsManagedTags": false,
+                    "enableExecuteCommand": false,
                     "healthCheckGracePeriodSeconds": 60,
                     "launchType": "FARGATE",
                     "loadBalancers": [
@@ -26664,6 +26758,7 @@
                         ]
                       }
                     },
+                    "platformVersion": "LATEST",
                     "serviceName": "lsit-ucpath-audit-production",
                     "taskDefinition": {
                       "Ref": "LsitucpathauditProductionTaskBA95AF0E"
@@ -28045,6 +28140,7 @@
                     },
                     "desiredCount": 1,
                     "enableEcsManagedTags": false,
+                    "enableExecuteCommand": false,
                     "healthCheckGracePeriodSeconds": 60,
                     "launchType": "FARGATE",
                     "loadBalancers": [
@@ -28077,6 +28173,7 @@
                         ]
                       }
                     },
+                    "platformVersion": "LATEST",
                     "serviceName": "lsit-ucpath-audit-staging",
                     "taskDefinition": {
                       "Ref": "LsitucpathauditStagingTask8BCF63DF"
@@ -29322,6 +29419,7 @@
                     },
                     "desiredCount": 1,
                     "enableEcsManagedTags": false,
+                    "enableExecuteCommand": false,
                     "healthCheckGracePeriodSeconds": 60,
                     "launchType": "FARGATE",
                     "loadBalancers": [
@@ -29354,6 +29452,7 @@
                         ]
                       }
                     },
+                    "platformVersion": "LATEST",
                     "serviceName": "lsit-comp2-production",
                     "taskDefinition": {
                       "Ref": "Lsitcomp2ProductionTaskD895BE85"

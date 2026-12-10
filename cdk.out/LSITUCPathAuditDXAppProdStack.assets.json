@@ -1,7 +1,7 @@
 {
   "version": "36.0.0",
   "files": {
-    "1c46862e2e73195a4a982f7422a92b0a10169fc6fdcbbd0b519d98f595c2aaf1": {
+    "29768ea9625ef9769e349fe10b72f55dec2973058d4ff15bc44e20f8b4491855": {
       "source": {
         "path": "LSITUCPathAuditDXAppProdStack.template.json",
         "packaging": "file"
@@ -9,7 +9,7 @@
       "destinations": {
         "042277129213-us-west-2": {
           "bucketName": "cdk-hnb659fds-assets-042277129213-us-west-2",
-          "objectKey": "1c46862e2e73195a4a982f7422a92b0a10169fc6fdcbbd0b519d98f595c2aaf1.json",
+          "objectKey": "29768ea9625ef9769e349fe10b72f55dec2973058d4ff15bc44e20f8b4491855.json",
           "region": "us-west-2",
           "assumeRoleArn": "arn:${AWS::Partition}:iam::042277129213:role/cdk-hnb659fds-file-publishing-role-042277129213-us-west-2"
         }

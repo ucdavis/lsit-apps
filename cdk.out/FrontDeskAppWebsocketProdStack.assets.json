@@ -1,7 +1,7 @@
 {
   "version": "36.0.0",
   "files": {
-    "3200a229f566c5cbe3dbbe4fe2b07d394821df5f900b9869e9979284b5cac1da": {
+    "92b8dc4a12a9e285a28a2ac69713e76a12b32bad3d17ceb1b49bf253f3663761": {
       "source": {
         "path": "FrontDeskAppWebsocketProdStack.template.json",
         "packaging": "file"
@@ -9,7 +9,7 @@
       "destinations": {
         "042277129213-us-west-2": {
           "bucketName": "cdk-hnb659fds-assets-042277129213-us-west-2",
-          "objectKey": "3200a229f566c5cbe3dbbe4fe2b07d394821df5f900b9869e9979284b5cac1da.json",
+          "objectKey": "92b8dc4a12a9e285a28a2ac69713e76a12b32bad3d17ceb1b49bf253f3663761.json",
           "region": "us-west-2",
           "assumeRoleArn": "arn:${AWS::Partition}:iam::042277129213:role/cdk-hnb659fds-file-publishing-role-042277129213-us-west-2"
         }

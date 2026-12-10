@@ -35,6 +35,7 @@ class LSITStack(Stack):
         public_facing = app_props.get("is_public_facing", True)
         auto_scaling = app_props.get("auto_scaling", False)
         git_repo = app_props.get("git_repo")
+        exec_cmd_enabled = app_props.get("exec_cmd_enabled", False)
 
         if not cluster:    
             cluster_name = task_name
@@ -76,8 +77,21 @@ class LSITStack(Stack):
             iam.PolicyStatement(
                 actions=["s3:GetObject"],
                 resources=["{bucket}/{app_name}/*".format(app_name=app_name,bucket=env_bucket_arn)]
-            )
+            ),
         )
+
+        if exec_cmd_enabled:
+            policy.add_statements(
+                iam.PolicyStatement(
+                        actions=[
+                            "ssmmessages:CreateControlChannel",
+                            "ssmmessages:CreateDataChannel",
+                            "ssmmessages:OpenControlChannel",
+                            "ssmmessages:OpenDataChannel"
+                        ],
+                        resources=["*"]
+                    )
+            )
 
         if git_repo:
             # Define the Federated Principal
@@ -210,7 +224,9 @@ class LSITStack(Stack):
                 desired_count=desired_count,
                 task_definition=task,
                 cluster=cluster,
-                service_name=task_name
+                service_name=task_name,
+                enable_execute_command=exec_cmd_enabled,
+                platform_version=ecs.FargatePlatformVersion.LATEST,
             )
         else:
             service = ecs.FargateService(
@@ -224,7 +240,8 @@ class LSITStack(Stack):
                 desired_count=desired_count,
                 task_definition=task,
                 cluster=cluster,
-                service_name=task_name
+                service_name=task_name,
+                enable_execute_command=exec_cmd_enabled
             )
         if auto_scaling:
             scaling = service.auto_scale_task_count(

@@ -1,7 +1,7 @@
 {
   "version": "36.0.0",
   "files": {
-    "46b92d1d89aa2c19c063ac9ca044bfeef5da59cd9707aa1f831a3c1546b8572f": {
+    "857cfa949f01560edd95077a8dc0445a5c8fb06df41ab491600f3ca57cc24edb": {
       "source": {
         "path": "LSITCoalAppProdStack.template.json",
         "packaging": "file"
@@ -9,7 +9,7 @@
       "destinations": {
         "042277129213-us-west-2": {
           "bucketName": "cdk-hnb659fds-assets-042277129213-us-west-2",
-          "objectKey": "46b92d1d89aa2c19c063ac9ca044bfeef5da59cd9707aa1f831a3c1546b8572f.json",
+          "objectKey": "857cfa949f01560edd95077a8dc0445a5c8fb06df41ab491600f3ca57cc24edb.json",
           "region": "us-west-2",
           "assumeRoleArn": "arn:${AWS::Partition}:iam::042277129213:role/cdk-hnb659fds-file-publishing-role-042277129213-us-west-2"
         }

@@ -1,7 +1,7 @@
 {
   "version": "36.0.0",
   "files": {
-    "e6bc249b1aa0c6f8170c1677fd556967fb73af8460248a1eb7cdda0c04ca8852": {
+    "db5a2c46592bf8fb8a7d1586fbb7a31abd4c842b2e89a0502335a8edf41f22c1": {
       "source": {
         "path": "ZoomQueueWebsocketDevelopmentStack.template.json",
         "packaging": "file"
@@ -9,7 +9,7 @@
       "destinations": {
         "042277129213-us-west-2": {
           "bucketName": "cdk-hnb659fds-assets-042277129213-us-west-2",
-          "objectKey": "e6bc249b1aa0c6f8170c1677fd556967fb73af8460248a1eb7cdda0c04ca8852.json",
+          "objectKey": "db5a2c46592bf8fb8a7d1586fbb7a31abd4c842b2e89a0502335a8edf41f22c1.json",
           "region": "us-west-2",
           "assumeRoleArn": "arn:${AWS::Partition}:iam::042277129213:role/cdk-hnb659fds-file-publishing-role-042277129213-us-west-2"
         }

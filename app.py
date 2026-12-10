@@ -404,6 +404,7 @@ LSITStack(
         "is_private": True,
         "additional_https_rule_priorities": [8],
         "additional_http_rule_priorities": [8],
+        "exec_cmd_enabled": True,
     },
     env=Environment(account=CDK_DEFAULT_ACCOUNT, region=CDK_DEFAULT_REGION),
 )
@@ -699,7 +700,8 @@ qualtrics_tools_staging_stack = LSITStack(
             "stage.qualtricstools.lsit.ucdavis.edu",
         ],
         "certificate_arns": ["arn:aws:acm:us-west-2:042277129213:certificate/048e7aa9-13ca-4f00-ac26-3ff4a6f7b207"],
-        "is_private": True
+        "is_private": True,
+        "exec_cmd_enabled": True,
     },
     env=Environment(account=CDK_DEFAULT_ACCOUNT, region=CDK_DEFAULT_REGION),
 )

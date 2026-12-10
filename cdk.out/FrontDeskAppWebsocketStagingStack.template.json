@@ -393,6 +393,7 @@
     },
     "DesiredCount": 1,
     "EnableECSManagedTags": false,
+    "EnableExecuteCommand": false,
     "HealthCheckGracePeriodSeconds": 60,
     "LaunchType": "FARGATE",
     "LoadBalancers": [
@@ -425,6 +426,7 @@
       ]
      }
     },
+    "PlatformVersion": "LATEST",
     "ServiceName": "frontdesk-app-websocket-staging",
     "TaskDefinition": {
      "Ref": "FrontdeskappwebsocketStagingTask00F3E563"

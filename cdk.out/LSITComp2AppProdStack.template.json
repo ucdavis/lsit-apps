@@ -280,6 +280,7 @@
     },
     "DesiredCount": 1,
     "EnableECSManagedTags": false,
+    "EnableExecuteCommand": false,
     "HealthCheckGracePeriodSeconds": 60,
     "LaunchType": "FARGATE",
     "LoadBalancers": [
@@ -312,6 +313,7 @@
       ]
      }
     },
+    "PlatformVersion": "LATEST",
     "ServiceName": "lsit-comp2-production",
     "TaskDefinition": {
      "Ref": "Lsitcomp2ProductionTaskD895BE85"

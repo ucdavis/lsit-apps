@@ -1,7 +1,7 @@
 {
   "version": "36.0.0",
   "files": {
-    "8883c0eb658c31edf4849c93218edd3d6b3d76c1466184eaff87b00e6ce37847": {
+    "777ca00a012962a5bed1f6f4947a91efd1b7217cc6952b2b0962f742d5d24b2c": {
       "source": {
         "path": "FrontDeskAppSessionWorkerStagingStack.template.json",
         "packaging": "file"
@@ -9,7 +9,7 @@
       "destinations": {
         "042277129213-us-west-2": {
           "bucketName": "cdk-hnb659fds-assets-042277129213-us-west-2",
-          "objectKey": "8883c0eb658c31edf4849c93218edd3d6b3d76c1466184eaff87b00e6ce37847.json",
+          "objectKey": "777ca00a012962a5bed1f6f4947a91efd1b7217cc6952b2b0962f742d5d24b2c.json",
           "region": "us-west-2",
           "assumeRoleArn": "arn:${AWS::Partition}:iam::042277129213:role/cdk-hnb659fds-file-publishing-role-042277129213-us-west-2"
         }
